@@ -1,0 +1,6 @@
+{
+  "name": "Birthday Surprise for Yeana",
+  "description": "A magical, interactive birthday surprise dedicated to Tasnim Hasan Yeana, crafted with love by Anjum Zinat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

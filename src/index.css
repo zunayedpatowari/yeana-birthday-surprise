@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-serif: 'Cormorant Garamond', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-handwriting: 'Caveat', cursive;
+  }
+
+  html {
+    -webkit-tap-highlight-color: transparent;
+    text-size-adjust: 100%;
+    -webkit-text-size-adjust: 100%;
+    overflow-x: hidden;
+  }
+
+  body {
+    overflow-x: hidden;
+    touch-action: pan-y;
+  }
+
+  button, a {
+    touch-action: manipulation;
+  }
+}
+
+.font-serif-magic {
+  font-family: var(--font-serif);
+}
+
+.font-sans-magic {
+  font-family: var(--font-sans);
+}
+
+.font-handwriting {
+  font-family: var(--font-handwriting);
+}
+
+/* Subtle Dreamy Keyframes */
+@keyframes flame-flicker {
+  0%, 100% {
+    transform: scale(1) rotate(-1deg);
+    opacity: 0.95;
+    filter: drop-shadow(0 0 6px rgba(251, 191, 36, 0.7));
+  }
+  25% {
+    transform: scale(1.06, 0.96) rotate(1.5deg);
+    opacity: 1;
+    filter: drop-shadow(0 0 10px rgba(245, 158, 11, 0.85));
+  }
+  50% {
+    transform: scale(0.96, 1.04) rotate(-1.5deg);
+    opacity: 0.9;
+    filter: drop-shadow(0 0 6px rgba(251, 146, 60, 0.75));
+  }
+  75% {
+    transform: scale(1.04, 0.98) rotate(1.5deg);
+    opacity: 1;
+    filter: drop-shadow(0 0 10px rgba(252, 211, 77, 0.85));
+  }
+}
+
+@keyframes smoke-drift {
+  0% {
+    opacity: 0.8;
+    transform: translateY(0) scale(0.6);
+  }
+  50% {
+    opacity: 0.5;
+    transform: translateY(-20px) translateX(4px) scale(1.1);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-40px) translateX(-3px) scale(1.5);
+  }
+}
+
+@keyframes float-gentle {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-6px) rotate(0.8deg);
+  }
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    opacity: 0.35;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.65;
+    transform: scale(1.04);
+  }
+}
+
+.animate-flame {
+  animation: flame-flicker 1.8s infinite ease-in-out;
+  transform-origin: bottom center;
+}
+
+.animate-smoke {
+  animation: smoke-drift 2.2s forwards ease-out;
+}
+
+.animate-float-slow {
+  animation: float-gentle 5s ease-in-out infinite;
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 4s ease-in-out infinite;
+}
+
+.envelope-shadow {
+  box-shadow: 0 15px 35px -10px rgba(225, 175, 185, 0.3), 0 1px 3px rgba(0, 0, 0, 0.04);
+}
